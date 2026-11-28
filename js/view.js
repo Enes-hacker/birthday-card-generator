@@ -246,7 +246,7 @@ function runIntro(card, theme, done) {
   } else if (theme.id === "fight") {
     const soapBox = mk("div", "intro-soap");
     const face = mk("div", "soap__face");
-    face.append(mk("span", "soap__small", "BIRTHDAY SOAP CO."), mk("span", "soap__name", card.n.toUpperCase()), mk("span", "soap__small soap__small--b", "HANDMADE · EST. TODAY"));
+    face.append(mk("span", "soap__small", "BIRTHDAY SOAP CO."), mk("span", "soap__name", card.n.toUpperCase()), mk("span", "soap__small soap__small--b", card.a ? `AGED ${card.a} YEARS` : "HANDMADE · EST. TODAY"));
     const bar = mk("div", "soap");
     bar.style.setProperty("--slen", Math.max(card.n.length, 4));
     bar.append(face);
